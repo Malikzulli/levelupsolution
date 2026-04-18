@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refund Policy - LevelUp Service Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        header {
+            background: white;
+            color: #1a1a1a;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #00d4ff;
+            white-space: nowrap;
+        }
+        .logo img {
+            height: 45px;
+            width: auto;
+            object-fit: contain;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: #1a1a1a;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #00d4ff;
+        }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: #1a1a1a;
+            transition: 0.3s;
+        }
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(10px, 10px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+        .page-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .content {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+        .content h2 {
+            color: #667eea;
+            font-size: 1.8rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        .content h3 {
+            color: #764ba2;
+            font-size: 1.3rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.8rem;
+        }
+        .content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        .content ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        .content li {
+            margin-bottom: 0.8rem;
+        }
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: #00d4ff;
+        }
+        .footer-section ul {
+            list-style: none;
+        }
+        .footer-section li {
+            margin-bottom: 0.5rem;
+        }
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer-section a:hover {
+            color: #00d4ff;
+        }
+        .payment-methods {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .payment-methods span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 5px;
+            color: #1a1a1a;
+            font-size: 1.5rem;
+            transition: all 0.3s;
+        }
+        .payment-methods span:hover {
+            transform: scale(1.1);
+            background: #00d4ff;
+        }
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+            nav ul {
+                position: absolute;
+                left: 0;
+                right: 0;
+                top: 70px;
+                background: #1a1a1a;
+                flex-direction: column;
+                gap: 0;
+                display: none;
+                padding: 1.5rem;
+                border-top: 1px solid #333;
+            }
+            nav ul.active {
+                display: flex;
+            }
+            nav ul li {
+                padding: 0.8rem 0;
+                border-bottom: 1px solid #333;
+            }
+            nav a {
+                color: white;
+            }
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="levelupservicesolutions-logo.png" alt="LevelUp Service Solutions Logo">
+            </a>
+            <ul id="navMenu">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#portfolio">Portfolio</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                 <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="refund.html">Refund Policy</a></li>
+                  <li><a href="terms.html">Terms of Service</a></li>
+            
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Refund Policy</h1>
+        <p>Your satisfaction is our priority</p>
+    </section>
+
+    <section class="content">
+        <h2>Refund Policy</h2>
+        <p>At LevelUp Service Solutions, we stand behind the quality of our work. We want you to be completely satisfied with our services. This refund policy outlines the terms and conditions for refunds.</p>
+
+        <h3>Service Refund Terms</h3>
+        <ul>
+            <li><strong>30-Day Money-Back Guarantee:</strong> If you're not satisfied with our services within 30 days of purchase, we offer a full refund, no questions asked.</li>
+            <li><strong>Partial Refund:</strong> If you're dissatisfied with a specific service component, we may offer a partial refund based on the nature of the issue.</li>
+            <li><strong>Web Development Projects:</strong> For custom development projects, refunds are available within 14 days of project completion if deliverables don't meet agreed specifications.</li>
+        </ul>
+
+        <h3>Eligibility for Refunds</h3>
+        <p>To be eligible for a refund, you must:</p>
+        <ul>
+            <li>Submit a refund request within the specified timeframe</li>
+            <li>Provide detailed documentation of the issue or reason for dissatisfaction</li>
+            <li>Allow us 5 business days to attempt to resolve the issue before processing the refund</li>
+            <li>Not have substantially used or modified the deliverables beyond reasonable testing</li>
+        </ul>
+
+        <h3>Non-Refundable Items</h3>
+        <ul>
+            <li>Services already fully rendered and deployed</li>
+            <li>Rush fees or expedited service charges</li>
+            <li>Third-party tools, software licenses, or hosting fees</li>
+            <li>Consulting services rendered</li>
+            <li>Services cancelled after work has commenced beyond the initial discovery phase</li>
+        </ul>
+
+        <h3>How to Request a Refund</h3>
+        <ol style="margin-left: 2rem; margin-bottom: 1rem;">
+            <li>Contact our customer service team at info@levelupservices.com</li>
+            <li>Provide your project details and order number</li>
+            <li>Clearly explain the reason for your refund request</li>
+            <li>Allow 5 business days for our team to review and attempt resolution</li>
+            <li>If approved, refunds will be processed within 7-10 business days to your original payment method</li>
+        </ol>
+
+        <h3>Refund Processing Time</h3>
+        <p>Once a refund is approved, please allow 7-10 business days for the funds to appear in your account. Processing times may vary depending on your financial institution.</p>
+
+        <h3>Special Circumstances</h3>
+        <ul>
+            <li><strong>Retainer Agreements:</strong> For ongoing service agreements, refunds apply only to unused service credits or months not yet rendered.</li>
+            <li><strong>Package Deals:</strong> Discounted package purchases are refunded at the discounted rate, not individual service rates.</li>
+            <li><strong>Promotional Offers:</strong> Services purchased under promotional pricing may be subject to modified refund terms.</li>
+        </ul>
+
+        <h3>Contact Information</h3>
+        <p>For any refund inquiries, please contact us:</p>
+        <ul>
+            <li><strong>Email:</strong> info@levelupservices.com</li>
+            <li><strong>Phone:</strong> 8134442466</li>
+            <li><strong>Address:</strong> Level Up Speech, Ester Chalouh SOLE MBR, 31 Southgate Ct, Brooklyn, NY 11223, USA</li>
+        </ul>
+
+        <h3>Policy Updates</h3>
+        <p>LevelUp Service Solutions reserves the right to update this refund policy at any time. Changes will be effective immediately upon posting to our website. Your continued use of our services after any modifications constitutes your acceptance of the updated policy.</p>
+
+        <p style="margin-top: 2rem; font-style: italic; color: #666;">Last Updated: 2024</p>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#portfolio">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: info@levelupservices.com</p>
+                <p>Phone: 8134442466</p>
+                <p>Address: 31 Southgate Ct
+Brooklyn, NY 11223
+USA</p>
+            </div>
+            <div class="footer-section">
+                <h3>Payment Methods</h3>
+                <p>We accept</p>
+                <div class="payment-methods">
+                    <span title="Visa"><i class="fab fa-cc-visa"></i></span>
+                    <span title="Mastercard"><i class="fab fa-cc-mastercard"></i></span>
+                    <span title="American Express"><i class="fab fa-cc-amex"></i></span>
+                    <span title="Discover"><i class="fab fa-cc-discover"></i></span>
+                    <span title="Amazon"><i class="fab fa-amazon"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 LevelUp Service Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
